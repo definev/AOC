@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Give OCaml Platform's `dune tools env` the opam switch's PATH.
+exec /opt/homebrew/bin/opam exec --switch=default -- dune "$@"

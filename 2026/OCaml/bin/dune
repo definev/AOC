@@ -1,0 +1,9 @@
+(executable
+ (public_name OCaml)
+ (name day01)
+ (modules day01)
+ (libraries OCaml))
+
+(executable
+ (name day02)
+ (modules day02))

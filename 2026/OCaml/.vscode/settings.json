@@ -1,0 +1,6 @@
+{
+    "ocaml.sandbox": {
+        "kind": "dune",
+        "path": "/Users/vsf/source/github.com/definev/AOC/2026/OCaml/.vscode/dune"
+    }
+}
