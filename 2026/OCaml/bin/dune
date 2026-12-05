@@ -7,3 +7,7 @@
 (executable
  (name day02)
  (modules day02))
+ 
+(executable
+ (name day03)
+ (modules day03))
